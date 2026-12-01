@@ -70,7 +70,7 @@
     "@testing-library/react-native": "^14.1.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^22.20.5",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.3",
     "babel-jest": "^30.0.0",
     "compare-versions": "6.1.1",
     "jest": "^30.0.0",
